@@ -20,6 +20,8 @@ With an LM:
 
 The DSPy modules are imported lazily so the deterministic path stays usable in
 environments where dspy's own dependencies are unavailable.
+
+A detailed Hungarian guide is in `dspy_vibe/README.hu.md`.
 """
 
 from __future__ import annotations
